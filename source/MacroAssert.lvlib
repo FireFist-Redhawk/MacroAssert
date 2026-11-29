@@ -31,6 +31,7 @@
 		<Item Name="Numeric Assertion.lvclass" Type="LVClass" URL="../Classes/Numeric Assertion/Numeric Assertion.lvclass"/>
 		<Item Name="Step.lvclass" Type="LVClass" URL="../Classes/Step/Step.lvclass"/>
 		<Item Name="String Assertion.lvclass" Type="LVClass" URL="../Classes/String Assertion/String Assertion.lvclass"/>
+		<Item Name="Submacro Step.lvclass" Type="LVClass" URL="../Classes/Submacro Step/Submacro Step.lvclass"/>
 		<Item Name="Timing Action.lvclass" Type="LVClass" URL="../Classes/Timing Action/Timing Action.lvclass"/>
 		<Item Name="Window Action.lvclass" Type="LVClass" URL="../Classes/Window Action/Window Action.lvclass"/>
 	</Item>
@@ -70,6 +71,7 @@
 			<Item Name="Convert Boolean to String.vi" Type="VI" URL="../SubVIs/Convert Boolean to String.vi"/>
 			<Item Name="Convert Hex String to String.vi" Type="VI" URL="../SubVIs/Convert Hex String to String.vi"/>
 			<Item Name="Convert String to Hex String.vi" Type="VI" URL="../SubVIs/Convert String to Hex String.vi"/>
+			<Item Name="Convert Tags to New Order.vi" Type="VI" URL="../SubVIs/Convert Tags to New Order.vi"/>
 			<Item Name="Convert to Valid File Name.vi" Type="VI" URL="../SubVIs/Convert to Valid File Name.vi"/>
 			<Item Name="Delete Macro.vi" Type="VI" URL="../SubVIs/Delete Macro.vi"/>
 			<Item Name="Find Matching Controls.vi" Type="VI" URL="../SubVIs/Find Matching Controls.vi"/>
@@ -78,6 +80,7 @@
 			<Item Name="Get Project Path from App Ref.vi" Type="VI" URL="../SubVIs/Get Project Path from App Ref.vi"/>
 			<Item Name="Get True Owning Pane.vi" Type="VI" URL="../SubVIs/Get True Owning Pane.vi"/>
 			<Item Name="Get VI Clone Names.vi" Type="VI" URL="../SubVIs/Get VI Clone Names.vi"/>
+			<Item Name="Increment Last Array Index.vi" Type="VI" URL="../SubVIs/Increment Last Array Index.vi"/>
 			<Item Name="Initialize Control Map.vi" Type="VI" URL="../SubVIs/Initialize Control Map.vi"/>
 			<Item Name="Initialize Results Array.vi" Type="VI" URL="../SubVIs/Initialize Results Array.vi"/>
 			<Item Name="Insert Control into Map.vi" Type="VI" URL="../SubVIs/Insert Control into Map.vi"/>
@@ -88,6 +91,7 @@
 			<Item Name="Open Project Reference.vi" Type="VI" URL="../SubVIs/Open Project Reference.vi"/>
 			<Item Name="Read Macro Names.vi" Type="VI" URL="../SubVIs/Read Macro Names.vi"/>
 			<Item Name="Timer FGV.vi" Type="VI" URL="../SubVIs/Timer FGV.vi"/>
+			<Item Name="Update Results.vi" Type="VI" URL="../SubVIs/Update Results.vi"/>
 			<Item Name="Update State Data.vi" Type="VI" URL="../SubVIs/Update State Data.vi"/>
 		</Item>
 		<Item Name="KBM Simulation" Type="Folder">
@@ -129,9 +133,11 @@
 			<Item Name="Convert Hotkey to String.vi" Type="VI" URL="../SubVIs/Convert Hotkey to String.vi"/>
 			<Item Name="Display Dialog.vi" Type="VI" URL="../SubVIs/Display Dialog.vi"/>
 			<Item Name="Display Errors.vi" Type="VI" URL="../SubVIs/Display Errors.vi"/>
+			<Item Name="Display Macro Steps.vi" Type="VI" URL="../SubVIs/Display Macro Steps.vi"/>
 			<Item Name="Process Menu Selection.vi" Type="VI" URL="../SubVIs/Process Menu Selection.vi"/>
 			<Item Name="Show Context Buttons.vi" Type="VI" URL="../SubVIs/Show Context Buttons.vi"/>
 			<Item Name="UI Interlocks.vi" Type="VI" URL="../SubVIs/UI Interlocks.vi"/>
+			<Item Name="Update Results in Tree.vi" Type="VI" URL="../SubVIs/Update Results in Tree.vi"/>
 		</Item>
 		<Item Name="User-Facing" Type="Folder">
 			<Item Name="About.vi" Type="VI" URL="../SubVIs/About.vi"/>
