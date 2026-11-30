@@ -11,6 +11,7 @@
 			<Item Name="Build Control Reference Map.vi" Type="VI" URL="../Classes/Support/Build Control Reference Map.vi"/>
 			<Item Name="Build Metadata String.vi" Type="VI" URL="../Classes/Support/Build Metadata String.vi"/>
 			<Item Name="Build Result String.vi" Type="VI" URL="../Classes/Support/Build Result String.vi"/>
+			<Item Name="Build Submacro Path.vi" Type="VI" URL="../Classes/Support/Build Submacro Path.vi"/>
 			<Item Name="Convert Modifiers to String.vi" Type="VI" URL="../Classes/Support/Convert Modifiers to String.vi"/>
 			<Item Name="Convert Step Index to Section Name.vi" Type="VI" URL="../Classes/Support/Convert Step Index to Section Name.vi"/>
 			<Item Name="Convert to Outcome.vi" Type="VI" URL="../Classes/Support/Convert to Outcome.vi"/>
