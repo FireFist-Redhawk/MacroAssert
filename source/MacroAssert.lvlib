@@ -47,6 +47,7 @@
 		<Item Name="FGV Actions.ctl" Type="VI" URL="../CTLs/FGV Actions.ctl"/>
 		<Item Name="Hotkey Type.ctl" Type="VI" URL="../CTLs/Hotkey Type.ctl"/>
 		<Item Name="Macro Config v1.ctl" Type="VI" URL="../CTLs/Macro Config v1.ctl"/>
+		<Item Name="Macro Data.ctl" Type="VI" URL="../CTLs/Macro Data.ctl"/>
 		<Item Name="Outcome.ctl" Type="VI" URL="../CTLs/Outcome.ctl"/>
 		<Item Name="Prompt for Step State Data.ctl" Type="VI" URL="../CTLs/Prompt for Step State Data.ctl"/>
 		<Item Name="Refs.ctl" Type="VI" URL="../CTLs/Refs.ctl"/>
@@ -65,9 +66,11 @@
 		</Item>
 		<Item Name="Data Utility" Type="Folder">
 			<Item Name="Add App Ref if Non-Existant.vi" Type="VI" URL="../SubVIs/Add App Ref if Non-Existant.vi"/>
+			<Item Name="Add Nesting Data.vi" Type="VI" URL="../SubVIs/Add Nesting Data.vi"/>
 			<Item Name="App Reference FGV.vi" Type="VI" URL="../SubVIs/App Reference FGV.vi"/>
 			<Item Name="Build Path to Macro.vi" Type="VI" URL="../SubVIs/Build Path to Macro.vi"/>
 			<Item Name="Build Report Path.vi" Type="VI" URL="../SubVIs/Build Report Path.vi"/>
+			<Item Name="Check Macro Nest State.vi" Type="VI" URL="../SubVIs/Check Macro Nest State.vi"/>
 			<Item Name="Convert Boolean to Disabled Enum.vi" Type="VI" URL="../SubVIs/Convert Boolean to Disabled Enum.vi"/>
 			<Item Name="Convert Boolean to String.vi" Type="VI" URL="../SubVIs/Convert Boolean to String.vi"/>
 			<Item Name="Convert Hex String to String.vi" Type="VI" URL="../SubVIs/Convert Hex String to String.vi"/>
