@@ -85,6 +85,7 @@
 			<Item Name="Get True Owning Pane.vi" Type="VI" URL="../SubVIs/Get True Owning Pane.vi"/>
 			<Item Name="Get VI Clone Names.vi" Type="VI" URL="../SubVIs/Get VI Clone Names.vi"/>
 			<Item Name="Increment Last Array Index.vi" Type="VI" URL="../SubVIs/Increment Last Array Index.vi"/>
+			<Item Name="Increment Nesting Levels.vi" Type="VI" URL="../SubVIs/Increment Nesting Levels.vi"/>
 			<Item Name="Initialize Control Map.vi" Type="VI" URL="../SubVIs/Initialize Control Map.vi"/>
 			<Item Name="Initialize Results Array.vi" Type="VI" URL="../SubVIs/Initialize Results Array.vi"/>
 			<Item Name="Insert Control into Map.vi" Type="VI" URL="../SubVIs/Insert Control into Map.vi"/>
