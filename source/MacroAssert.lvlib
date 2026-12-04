@@ -135,6 +135,7 @@
 		<Item Name="UI Utility" Type="Folder">
 			<Item Name="Build Display Preview.vi" Type="VI" URL="../SubVIs/Build Display Preview.vi"/>
 			<Item Name="Build Status Message.vi" Type="VI" URL="../SubVIs/Build Status Message.vi"/>
+			<Item Name="Build Step Status.vi" Type="VI" URL="../SubVIs/Build Step Status.vi"/>
 			<Item Name="Center Dialog on Caller.vi" Type="VI" URL="../SubVIs/Center Dialog on Caller.vi"/>
 			<Item Name="Convert Hotkey to String.vi" Type="VI" URL="../SubVIs/Convert Hotkey to String.vi"/>
 			<Item Name="Display Dialog.vi" Type="VI" URL="../SubVIs/Display Dialog.vi"/>
