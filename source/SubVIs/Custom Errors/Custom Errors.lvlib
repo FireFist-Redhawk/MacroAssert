@@ -18,4 +18,5 @@
 	<Item Name="5010 Image Sizes Not Equal.vi" Type="VI" URL="../5010 Image Sizes Not Equal.vi"/>
 	<Item Name="5011 Array Dimension Not Supported.vi" Type="VI" URL="../5011 Array Dimension Not Supported.vi"/>
 	<Item Name="5012 Unexpected Control Data Type.vi" Type="VI" URL="../5012 Unexpected Control Data Type.vi"/>
+	<Item Name="5013 Bad Calling Macro Path.vi" Type="VI" URL="../5013 Bad Calling Macro Path.vi"/>
 </Library>

@@ -71,6 +71,7 @@
 			<Item Name="Build Path to Macro.vi" Type="VI" URL="../SubVIs/Build Path to Macro.vi"/>
 			<Item Name="Build Report Path.vi" Type="VI" URL="../SubVIs/Build Report Path.vi"/>
 			<Item Name="Check Macro Nest State.vi" Type="VI" URL="../SubVIs/Check Macro Nest State.vi"/>
+			<Item Name="Check Submacro Path.vi" Type="VI" URL="../SubVIs/Check Submacro Path.vi"/>
 			<Item Name="Convert Boolean to Disabled Enum.vi" Type="VI" URL="../SubVIs/Convert Boolean to Disabled Enum.vi"/>
 			<Item Name="Convert Boolean to String.vi" Type="VI" URL="../SubVIs/Convert Boolean to String.vi"/>
 			<Item Name="Convert Hex String to String.vi" Type="VI" URL="../SubVIs/Convert Hex String to String.vi"/>
