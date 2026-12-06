@@ -1,7 +1,7 @@
-<VI_Package_Builder_Settings Version="2020.1" Created_Date="2026-08-18 12:13:07" Modified_Date="2026-09-01 19:43:03" Creator="acasalen" Comments="" ID="37b8656912084b73d3d04d04328e64da">
+<VI_Package_Builder_Settings Version="2020.1" Created_Date="2026-08-18 12:13:07" Modified_Date="2026-12-06 00:40:03" Creator="acasalen" Comments="" ID="068a488679fc1dfab325f93dfc415164">
   <Library_General_Settings>
     <Package_File_Name>Redhawk_lib_MacroAssert</Package_File_Name>
-    <Library_Version>0.2.0.12</Library_Version>
+    <Library_Version>0.3.0.13</Library_Version>
     <Auto_Increment_Version>false</Auto_Increment_Version>
     <Library_Source_Folder>.</Library_Source_Folder>
     <Library_Output_Folder>..\..\builds\MacroAssert</Library_Output_Folder>
@@ -14,6 +14,8 @@
     <Product_Name>MacroAssert</Product_Name>
     <Was_Built>true</Was_Built>
     <Target>LabVIEW</Target>
+    <Package_LabVIEW_Save_Version>false</Package_LabVIEW_Save_Version>
+    <LabVIEW_Save_Version/>
   </Library_General_Settings>
   <Advanced_Settings>
     <Package_Dependencies>
@@ -47,10 +49,10 @@
       <Copyright/>
       <Packager>Andrew Casalenuovo</Packager>
       <URL>https://github.com/FireFist-Redhawk/MacroAssert</URL>
-      <Release_Notes>- Rearranged front panel controls.
-- Changed how steps are displayed on the front panel.
-- Enhanced test reports.
-- Added required OpenG dependencies to package.</Release_Notes>
+      <Release_Notes>- Implemented submacros.
+- Enhanced the process of identifying identically named controls in clusters and subpanels.
+- Fixed some issues that some steps were having when testing a run-time app remotely.
+- Fixed an issue where `Get Cursor Info.vi` was not functioning in 64-bit.</Release_Notes>
     </Description>
     <Destinations>
       <Toolkit_VIs>
