@@ -80,12 +80,12 @@
 			<Item Name="Convert to Valid File Name.vi" Type="VI" URL="../SubVIs/Convert to Valid File Name.vi"/>
 			<Item Name="Delete Macro.vi" Type="VI" URL="../SubVIs/Delete Macro.vi"/>
 			<Item Name="Find Matching Controls.vi" Type="VI" URL="../SubVIs/Find Matching Controls.vi"/>
+			<Item Name="Find Result Split Indexes.vi" Type="VI" URL="../SubVIs/Find Result Split Indexes.vi"/>
 			<Item Name="Get All VIs in Memory.vi" Type="VI" URL="../SubVIs/Get All VIs in Memory.vi"/>
 			<Item Name="Get App Port.vi" Type="VI" URL="../SubVIs/Get App Port.vi"/>
 			<Item Name="Get Project Path from App Ref.vi" Type="VI" URL="../SubVIs/Get Project Path from App Ref.vi"/>
 			<Item Name="Get True Owning Pane.vi" Type="VI" URL="../SubVIs/Get True Owning Pane.vi"/>
 			<Item Name="Get VI Clone Names.vi" Type="VI" URL="../SubVIs/Get VI Clone Names.vi"/>
-			<Item Name="Increment Last Array Index.vi" Type="VI" URL="../SubVIs/Increment Last Array Index.vi"/>
 			<Item Name="Increment Nesting Levels.vi" Type="VI" URL="../SubVIs/Increment Nesting Levels.vi"/>
 			<Item Name="Initialize Control Map.vi" Type="VI" URL="../SubVIs/Initialize Control Map.vi"/>
 			<Item Name="Initialize Results Array.vi" Type="VI" URL="../SubVIs/Initialize Results Array.vi"/>
