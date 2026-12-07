@@ -1,7 +1,7 @@
-<VI_Package_Builder_Settings Version="2020.1" Created_Date="2026-08-18 12:13:07" Modified_Date="2026-12-06 00:40:03" Creator="acasalen" Comments="" ID="068a488679fc1dfab325f93dfc415164">
+<VI_Package_Builder_Settings Version="2020.1" Created_Date="2026-08-18 12:13:07" Modified_Date="2026-12-06 20:41:57" Creator="acasalen" Comments="" ID="91a6c7df5c01e23e7e79fc1e5193e669">
   <Library_General_Settings>
     <Package_File_Name>Redhawk_lib_MacroAssert</Package_File_Name>
-    <Library_Version>0.3.0.13</Library_Version>
+    <Library_Version>0.3.0.15</Library_Version>
     <Auto_Increment_Version>false</Auto_Increment_Version>
     <Library_Source_Folder>.</Library_Source_Folder>
     <Library_Output_Folder>..\..\builds\MacroAssert</Library_Output_Folder>
