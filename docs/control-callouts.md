@@ -10,26 +10,51 @@ nav_order: l0s004
 
 # Introduction
 
-Many step subtypes require a unique control to be specified. In most cases, the label of the control is enough to uniquely identify that control. In more complex front panel implementations, however, the label itself may not be enough. There are two main situations in which a front panel may have two of the same control name: controls within clusters, and controls inside subpanels. This section outlines several methods that can be used to call out those control names.
+Many step subtypes require a control name. If only one control has that label on the front panel, enter its label directly.
+
+In more complex front panels, multiple controls can have the same label. This commonly occurs when controls are placed in clusters or subpanels. Qualified control names distinguish one of these controls by specifying its container.
 
 
 # Qualified notation
 
-The algorithm that finds the specified control within a front panel accepts a "qualified control" notation, which is achieved by using double colons (`::`) to specify the container of the control. As an example, take a look at the main panel of the MacroAssert tool itself:
+Use double colons (`::`) to separate a container name or class from a control name:
 
-![Image](assets/images/macroassert-control-callouts-1.png)
+| Notation | Qualifies by | Example |
+| --- | --- | --- |
+| `[CONTAINER_LABEL]::[CONTROL_LABEL]` | Container label | `Dbl Click::Delete Step` |
+| `@[CONTAINER_CLASS]::[CONTROL_LABEL]` | Container class | `@Cluster::Delete Step` |
 
-The cluster that appears when a step is double clicked is labeled **Dbl Click**. Within that cluster, there are four buttons with the following labels: **Insert Before**, **Insert After**, **Modify Step**, and **Delete Step**. However, buttons with those same labels exist on the front panel as well. If a step calls out `Delete Step`, the step will result in an error due to multiple controls of the same label being found.
+For example, on the main MacroAssert front panel:
 
-The first method to call out these controls uniquely is to specify `[CONTAINER_LABEL]::[CONTROL_LABEL]`. If a step calls out `Dbl Click::Delete Step`, for example, that will uniquely specify the button within the cluster. This is more specific than the next method.
+![Main panel with controls that have duplicate labels](assets/images/macroassert-control-callouts-1.png)
 
-Another method to call out the controls uniquely is to specify `@[CONTAINER_CLASS]::[CONTROL_LABEL]`. If a step calls out `@Cluster::Delete Step`, for example, that will uniquely specify the button within the cluster. This is more generic than the previous method.
+The **Dbl Click** cluster contains a **Delete Step** button. The front panel also contains a **Delete Step** button. If a step calls out `Delete Step` by itself, MacroAssert finds multiple controls and reports an error.
 
-Each method has tradeoffs in terms of specificity and modularity. Method 2 would be the preferred method here, as it will still work even if **Dbl Click** is changed to a different label. However, if a front panel contains multiple clusters with a **Delete Step** button in them, method 1 would then be necessary to call out the **Delete Step** button within a specific cluster.
+## Qualifying by container label
 
-These methods can be combined to call out controls that are nested more than one level deep. For example, a control within a cluster within a subpanel can be called out by entering `@SubPanel::[CLUSTER_LABEL]::[CONTROL_LABEL]`.
+Use a container label when the container name distinguishes the control:
+
+`Dbl Click::Delete Step`
+
+This is the most specific option. It no longer identifies the control if the container label is renamed.
+
+## Qualifying by container class
+
+Use a container class when the control should remain identifiable after a container is renamed:
+
+`@Cluster::Delete Step`
+
+The `@` prefix indicates that `Cluster` is the container class rather than its label. This option is less specific. If the front panel contains multiple clusters with a **Delete Step** button, qualify the desired cluster by label instead: `Dbl Click::Delete Step`.
+
+## Nested containers
+
+Combine container qualifiers to address controls nested more than one level deep. For example:
+
+`@SubPanel::Settings::Delete Step`
+
+This addresses the **Delete Step** control inside a cluster labeled **Settings**, within a subpanel.
 
 
 # Remarks
 
-The ability for the tool to identify controls within subpanels when being ran on a remote application instance is not fully implemented.
+Identifying controls inside subpanels is not fully implemented when running against a remote application instance.
