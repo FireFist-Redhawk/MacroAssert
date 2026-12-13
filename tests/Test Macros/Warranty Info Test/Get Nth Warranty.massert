@@ -11,7 +11,7 @@ Delay = 50
 Repeat = 1
 Notes = ""
 AbortOnFail = FALSE
-SubmacroPath = "Get Next Lenovo SN.ini"
+SubmacroPath = "Get Next Lenovo SN.massert"
 
 [Step 2]
 Type = "Submacro"
@@ -19,4 +19,4 @@ Delay = 50
 Repeat = 1
 Notes = ""
 AbortOnFail = FALSE
-SubmacroPath = "/C/Users/Public/Documents/MacroAssert/Macros/Get Warranty from SN.ini"
+SubmacroPath = "/C/Users/Public/Documents/MacroAssert/Macros/Get Warranty from SN.massert"

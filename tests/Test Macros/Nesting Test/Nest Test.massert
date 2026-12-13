@@ -11,7 +11,7 @@ Delay = 0
 Repeat = 3
 Notes = ""
 AbortOnFail = FALSE
-SubmacroPath = "Nest Test--sub.ini"
+SubmacroPath = "Nest Test--sub.massert"
 
 [Step 2]
 Type = "Submacro"
@@ -19,4 +19,4 @@ Delay = 50
 Repeat = 2
 Notes = ""
 AbortOnFail = FALSE
-SubmacroPath = "Nest Test--sub.ini"
+SubmacroPath = "Nest Test--sub.massert"

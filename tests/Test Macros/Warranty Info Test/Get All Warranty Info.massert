@@ -53,7 +53,7 @@ Delay = 50
 Repeat = 1
 Notes = ""
 AbortOnFail = FALSE
-SubmacroPath = "/C/Users/Public/Documents/MacroAssert/Macros/Get Warranty from SN.ini"
+SubmacroPath = "/C/Users/Public/Documents/MacroAssert/Macros/Get Warranty from SN.massert"
 
 [Step 5]
 Type = "Submacro"
@@ -61,4 +61,4 @@ Delay = 50
 Repeat = 4
 Notes = ""
 AbortOnFail = FALSE
-SubmacroPath = "/C/Users/Public/Documents/MacroAssert/Macros/Get Nth Warranty.ini"
+SubmacroPath = "/C/Users/Public/Documents/MacroAssert/Macros/Get Nth Warranty.massert"

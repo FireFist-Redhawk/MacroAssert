@@ -11,7 +11,7 @@ Delay = 50
 Repeat = 1
 Notes = ""
 AbortOnFail = FALSE
-SubmacroPath = "Set Line Color Green.ini"
+SubmacroPath = "Set Line Color Green.massert"
 
 [Step 2]
 Type = "Submacro"
@@ -19,7 +19,7 @@ Delay = 50
 Repeat = 1
 Notes = ""
 AbortOnFail = FALSE
-SubmacroPath = "Set Fill Color Blue.ini"
+SubmacroPath = "Set Fill Color Blue.massert"
 
 [Step 3]
 Type = "Mouse Action"
@@ -46,7 +46,7 @@ Delay = 0
 Repeat = 1
 Notes = ""
 AbortOnFail = FALSE
-SubmacroPath = "Test Pencil Cursor Icon.ini"
+SubmacroPath = "Test Pencil Cursor Icon.massert"
 
 [Step 5]
 Type = "Mouse Action"

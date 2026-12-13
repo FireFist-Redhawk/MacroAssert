@@ -11,7 +11,7 @@ Delay = 0
 Repeat = 1
 Notes = ""
 AbortOnFail = FALSE
-SubmacroPath = "Enter Random Name.ini"
+SubmacroPath = "Enter Random Name.massert"
 
 [Step 2]
 Type = "Numeric Assertion"

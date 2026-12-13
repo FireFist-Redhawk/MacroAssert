@@ -43,7 +43,7 @@ Delay = 0
 Repeat = 1
 Notes = ""
 AbortOnFail = FALSE
-SubmacroPath = "Delete First Layer.ini"
+SubmacroPath = "Delete First Layer.massert"
 
 [Step 5]
 Type = "Mouse Action"
@@ -70,7 +70,7 @@ Delay = 0
 Repeat = 1
 Notes = ""
 AbortOnFail = FALSE
-SubmacroPath = "Test All Layers Removed.ini"
+SubmacroPath = "Test All Layers Removed.massert"
 
 [Step 7]
 Type = "Submacro"
@@ -78,7 +78,7 @@ Delay = 0
 Repeat = 1
 Notes = ""
 AbortOnFail = FALSE
-SubmacroPath = "Test Pencil X Shape.ini"
+SubmacroPath = "Test Pencil X Shape.massert"
 
 [Step 8]
 Type = "Submacro"
@@ -86,7 +86,7 @@ Delay = 50
 Repeat = 1
 Notes = ""
 AbortOnFail = FALSE
-SubmacroPath = "Test Pencil Bar Addition.ini"
+SubmacroPath = "Test Pencil Bar Addition.massert"
 
 [Step 9]
 Type = "Submacro"
@@ -94,7 +94,7 @@ Delay = 50
 Repeat = 1
 Notes = ""
 AbortOnFail = FALSE
-SubmacroPath = "Delete First Layer.ini"
+SubmacroPath = "Delete First Layer.massert"
 
 [Step 10]
 Type = "Submacro"
@@ -102,4 +102,4 @@ Delay = 50
 Repeat = 1
 Notes = ""
 AbortOnFail = FALSE
-SubmacroPath = "Test Pencil ESC Cancel.ini"
+SubmacroPath = "Test Pencil ESC Cancel.massert"

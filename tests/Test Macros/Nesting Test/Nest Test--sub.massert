@@ -42,4 +42,4 @@ Delay = 50
 Repeat = 2
 Notes = ""
 AbortOnFail = FALSE
-SubmacroPath = "Nest Test--2xsub.ini"
+SubmacroPath = "Nest Test--2xsub.massert"

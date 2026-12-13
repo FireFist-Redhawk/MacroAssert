@@ -11,7 +11,7 @@ Delay = 0
 Repeat = 1
 Notes = ""
 AbortOnFail = FALSE
-SubmacroPath = "Initial Checks.ini"
+SubmacroPath = "Initial Checks.massert"
 
 [Step 2]
 Type = "Mouse Action"
@@ -50,7 +50,7 @@ Delay = 50
 Repeat = 1
 Notes = ""
 AbortOnFail = FALSE
-SubmacroPath = "Test Three Button Dialog.ini"
+SubmacroPath = "Test Three Button Dialog.massert"
 
 [Step 5]
 Type = "Submacro"
@@ -58,7 +58,7 @@ Delay = 0
 Repeat = 1
 Notes = ""
 AbortOnFail = FALSE
-SubmacroPath = "Test Names Listbox.ini"
+SubmacroPath = "Test Names Listbox.massert"
 
 [Step 6]
 Type = "Mouse Action"
