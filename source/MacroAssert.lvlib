@@ -141,7 +141,9 @@
 			<Item Name="Display Dialog.vi" Type="VI" URL="../SubVIs/Display Dialog.vi"/>
 			<Item Name="Display Errors.vi" Type="VI" URL="../SubVIs/Display Errors.vi"/>
 			<Item Name="Display Macro Steps.vi" Type="VI" URL="../SubVIs/Display Macro Steps.vi"/>
+			<Item Name="Get Tree Top Index.vi" Type="VI" URL="../SubVIs/Get Tree Top Index.vi"/>
 			<Item Name="Process Menu Selection.vi" Type="VI" URL="../SubVIs/Process Menu Selection.vi"/>
+			<Item Name="Set Tree Top Index.vi" Type="VI" URL="../SubVIs/Set Tree Top Index.vi"/>
 			<Item Name="Show Context Buttons.vi" Type="VI" URL="../SubVIs/Show Context Buttons.vi"/>
 			<Item Name="UI Interlocks.vi" Type="VI" URL="../SubVIs/UI Interlocks.vi"/>
 			<Item Name="Update Results in Tree.vi" Type="VI" URL="../SubVIs/Update Results in Tree.vi"/>
