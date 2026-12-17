@@ -62,6 +62,7 @@
 		</Item>
 		<Item Name="Constants" Type="Folder">
 			<Item Name="Config Path--constant.vi" Type="VI" URL="../SubVIs/Config Path--constant.vi"/>
+			<Item Name="Current Schema Version--constant.vi" Type="VI" URL="../SubVIs/Current Schema Version--constant.vi"/>
 			<Item Name="Default Config--constant.vi" Type="VI" URL="../SubVIs/Default Config--constant.vi"/>
 		</Item>
 		<Item Name="Data Utility" Type="Folder">
