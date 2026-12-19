@@ -33,6 +33,7 @@
 		<Item Name="Step.lvclass" Type="LVClass" URL="../Classes/Step/Step.lvclass"/>
 		<Item Name="String Assertion.lvclass" Type="LVClass" URL="../Classes/String Assertion/String Assertion.lvclass"/>
 		<Item Name="Submacro Step.lvclass" Type="LVClass" URL="../Classes/Submacro Step/Submacro Step.lvclass"/>
+		<Item Name="System Exec Action.lvclass" Type="LVClass" URL="../Classes/System Exec Action/System Exec Action.lvclass"/>
 		<Item Name="Timing Action.lvclass" Type="LVClass" URL="../Classes/Timing Action/Timing Action.lvclass"/>
 		<Item Name="Window Action.lvclass" Type="LVClass" URL="../Classes/Window Action/Window Action.lvclass"/>
 	</Item>
