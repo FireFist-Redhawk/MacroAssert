@@ -15,6 +15,7 @@
 	<Item Name="5005 Control Name Not Found.vi" Type="VI" URL="../5005 Control Name Not Found.vi"/>
 	<Item Name="5006 Unexpected Control Class.vi" Type="VI" URL="../5006 Unexpected Control Class.vi"/>
 	<Item Name="5007 Unhandled Application Type.vi" Type="VI" URL="../5007 Unhandled Application Type.vi"/>
+	<Item Name="5008 Unhandled Schema Version.vi" Type="VI" URL="../5008 Unhandled Schema Version.vi"/>
 	<Item Name="5009 Subset Rectangles Not Equal.vi" Type="VI" URL="../5009 Subset Rectangles Not Equal.vi"/>
 	<Item Name="5010 Image Sizes Not Equal.vi" Type="VI" URL="../5010 Image Sizes Not Equal.vi"/>
 	<Item Name="5011 Array Dimension Not Supported.vi" Type="VI" URL="../5011 Array Dimension Not Supported.vi"/>
