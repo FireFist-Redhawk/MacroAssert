@@ -154,7 +154,6 @@
 			<Item Name="About.vi" Type="VI" URL="../SubVIs/About.vi"/>
 			<Item Name="Edit Options.vi" Type="VI" URL="../SubVIs/Edit Options.vi"/>
 			<Item Name="Prompt for App Instance.vi" Type="VI" URL="../SubVIs/Prompt for App Instance.vi"/>
-			<Item Name="Prompt for Step.vi" Type="VI" URL="../SubVIs/Prompt for Step.vi"/>
 		</Item>
 		<Item Name="Custom Errors.lvlib" Type="Library" URL="../SubVIs/Custom Errors/Custom Errors.lvlib"/>
 		<Item Name="FaKI State Machine.lvlib" Type="Library" URL="../SubVIs/FaKI State Machine/FaKI State Machine.lvlib"/>
