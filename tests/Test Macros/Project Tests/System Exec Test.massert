@@ -1,0 +1,19 @@
+[Config]
+N = 1
+Description = ""
+DateCreated = "12/20/2026 7:46:21 PM"
+DateUpdated = "12/20/2026 7:46:40 PM"
+MonitorInfo = "1920,1080|1920,1080|1920,1080"
+
+[Step 1]
+Type = "System Exec Action"
+Delay = 50
+Repeat = 1
+Notes = ""
+AbortOnFail = FALSE
+CommandLine = "cmd /c copy "C:\\Users\\User\\Desktop\\temp\\file.txt" "C:\\Users\\User\\Desktop\\temp\\Save for Previous Error Test Demo\\""
+StandardInput = ""
+WorkingDirectory = "."
+RunMinimized = FALSE
+WaitUntilCompletion = TRUE
+ExpectedOutputSize = 4096

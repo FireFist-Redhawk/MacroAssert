@@ -22,4 +22,5 @@
 	<Item Name="5012 Unexpected Control Data Type.vi" Type="VI" URL="../5012 Unexpected Control Data Type.vi"/>
 	<Item Name="5013 Bad Calling Macro Path.vi" Type="VI" URL="../5013 Bad Calling Macro Path.vi"/>
 	<Item Name="5014 Submacro Recursion.vi" Type="VI" URL="../5014 Submacro Recursion.vi"/>
+	<Item Name="5015 Nonzero Return Code.vi" Type="VI" URL="../5015 Nonzero Return Code.vi"/>
 </Library>
