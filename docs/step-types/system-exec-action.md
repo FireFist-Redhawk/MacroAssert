@@ -52,4 +52,4 @@ Used to improve memory efficiency. Use a number slightly larger than the output 
 
 # Remarks
 
-The generic **Delay** parameter is not used in this step. The generic **Repeat** parameter is still used, however.
+The generic **Repeat** parameter is not used in this step. The generic **Delay** parameter is still used, however.
