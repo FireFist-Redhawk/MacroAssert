@@ -14,6 +14,7 @@
 		<Property Name="server.vi.callsEnabled" Type="Bool">true</Property>
 		<Property Name="server.vi.propertiesEnabled" Type="Bool">true</Property>
 		<Property Name="specify.custom.address" Type="Bool">false</Property>
+		<Item Name="MacroAssert Unit Tests.lvproj" Type="Document" URL="../../tests/Unit Tests/MacroAssert Unit Tests.lvproj"/>
 		<Item Name="MacroAssert.lvlib" Type="Library" URL="../MacroAssert.lvlib"/>
 		<Item Name="Dependencies" Type="Dependencies"/>
 		<Item Name="Build Specifications" Type="Build"/>
