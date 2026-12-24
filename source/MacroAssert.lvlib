@@ -81,6 +81,7 @@
 			<Item Name="Convert Tags to New Order.vi" Type="VI" URL="../SubVIs/Convert Tags to New Order.vi"/>
 			<Item Name="Convert to Valid File Name.vi" Type="VI" URL="../SubVIs/Convert to Valid File Name.vi"/>
 			<Item Name="Delete Macro.vi" Type="VI" URL="../SubVIs/Delete Macro.vi"/>
+			<Item Name="Filter Array.vi" Type="VI" URL="../SubVIs/Filter Array.vi"/>
 			<Item Name="Find Matching Controls.vi" Type="VI" URL="../SubVIs/Find Matching Controls.vi"/>
 			<Item Name="Find Result Split Indexes.vi" Type="VI" URL="../SubVIs/Find Result Split Indexes.vi"/>
 			<Item Name="Get All VIs in Memory.vi" Type="VI" URL="../SubVIs/Get All VIs in Memory.vi"/>
