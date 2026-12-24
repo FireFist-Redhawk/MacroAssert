@@ -8,16 +8,27 @@
 	<Property Name="NI_IconEditor" Type="Str">50 54 49 49 56 48 48 49 13 0 0 0 0 1 23 21 76 111 97 100 32 38 32 85 110 108 111 97 100 46 108 118 99 108 97 115 115 0 0 1 0 0 0 0 0 9 0 0 4 49 1 100 0 0 80 84 72 48 0 0 0 4 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 15 13 76 97 121 101 114 46 108 118 99 108 97 115 115 0 0 1 0 0 0 0 0 7 0 0 3 189 0 0 0 0 0 0 0 0 0 0 3 162 0 40 0 0 3 156 0 0 3 96 0 0 0 0 0 9 0 32 0 24 0 0 0 0 0 255 255 255 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 0 0 0 0 0 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 0 0 0 0 0 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 0 0 0 0 0 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 0 0 0 0 0 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 0 0 0 0 0 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 0 0 0 0 0 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 161 241 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 0 0 0 7 86 73 32 73 99 111 110 100 1 0 0 0 0 0 8 87 73 78 32 85 84 73 76 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 11 83 109 97 108 108 32 70 111 110 116 115 0 1 8 1 1
 
 </Property>
-	<Item Name="New KBM Sim" Type="Folder">
+	<Item Name="KBM Simulation" Type="Folder">
+		<Item Name="Build Key Down Input.vi" Type="VI" URL="../Build Key Down Input.vi"/>
+		<Item Name="Build Key Press Input.vi" Type="VI" URL="../Build Key Press Input.vi"/>
+		<Item Name="Build Key Up Input.vi" Type="VI" URL="../Build Key Up Input.vi"/>
 		<Item Name="Build KEYBDINPUT Struct.vi" Type="VI" URL="../Build KEYBDINPUT Struct.vi"/>
 		<Item Name="Build SendInput Struct.vi" Type="VI" URL="../Build SendInput Struct.vi"/>
 		<Item Name="Generate SendInput Data.vi" Type="VI" URL="../Generate SendInput Data.vi"/>
+		<Item Name="Get Cursor Position.vi" Type="VI" URL="../Get Cursor Position.vi"/>
 		<Item Name="Get Keyboard Information.vi" Type="VI" URL="../Get Keyboard Information.vi"/>
 		<Item Name="Input Type.ctl" Type="VI" URL="../Input Type.ctl"/>
 		<Item Name="Key Control.vi" Type="VI" URL="../Key Control.vi"/>
 		<Item Name="Key Down.vi" Type="VI" URL="../Key Down.vi"/>
-		<Item Name="Key Press Sequence.vi" Type="VI" URL="../Key Press Sequence.vi"/>
+		<Item Name="Key Press.vi" Type="VI" URL="../Key Press.vi"/>
 		<Item Name="Key Up.vi" Type="VI" URL="../Key Up.vi"/>
+		<Item Name="Modifiers Down.vi" Type="VI" URL="../Modifiers Down.vi"/>
+		<Item Name="Modifiers Up.vi" Type="VI" URL="../Modifiers Up.vi"/>
+		<Item Name="Mouse Click.vi" Type="VI" URL="../Mouse Click.vi"/>
+		<Item Name="Mouse Down.vi" Type="VI" URL="../Mouse Down.vi"/>
+		<Item Name="Mouse Move.vi" Type="VI" URL="../Mouse Move.vi"/>
+		<Item Name="Mouse Up.vi" Type="VI" URL="../Mouse Up.vi"/>
+		<Item Name="Mouse Wheel.vi" Type="VI" URL="../Mouse Wheel.vi"/>
 		<Item Name="Run Virtual Key Entries.vi" Type="VI" URL="../Run Virtual Key Entries.vi"/>
 		<Item Name="String to Virtual Key Array.vi" Type="VI" URL="../String to Virtual Key Array.vi"/>
 	</Item>

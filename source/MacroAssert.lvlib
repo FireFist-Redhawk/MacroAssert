@@ -103,19 +103,6 @@
 			<Item Name="Update Results.vi" Type="VI" URL="../SubVIs/Update Results.vi"/>
 			<Item Name="Update State Data.vi" Type="VI" URL="../SubVIs/Update State Data.vi"/>
 		</Item>
-		<Item Name="KBM Simulation" Type="Folder">
-			<Item Name="Get Cursor Position.vi" Type="VI" URL="../SubVIs/KBM Simulation/Get Cursor Position.vi"/>
-			<Item Name="Key Down.vi" Type="VI" URL="../SubVIs/KBM Simulation/Key Down.vi"/>
-			<Item Name="Key Press.vi" Type="VI" URL="../SubVIs/KBM Simulation/Key Press.vi"/>
-			<Item Name="Key Up.vi" Type="VI" URL="../SubVIs/KBM Simulation/Key Up.vi"/>
-			<Item Name="Modifiers Down.vi" Type="VI" URL="../SubVIs/KBM Simulation/Modifiers Down.vi"/>
-			<Item Name="Modifiers Up.vi" Type="VI" URL="../SubVIs/KBM Simulation/Modifiers Up.vi"/>
-			<Item Name="Mouse Click.vi" Type="VI" URL="../SubVIs/KBM Simulation/Mouse Click.vi"/>
-			<Item Name="Mouse Down.vi" Type="VI" URL="../SubVIs/KBM Simulation/Mouse Down.vi"/>
-			<Item Name="Mouse Move.vi" Type="VI" URL="../SubVIs/KBM Simulation/Mouse Move.vi"/>
-			<Item Name="Mouse Up.vi" Type="VI" URL="../SubVIs/KBM Simulation/Mouse Up.vi"/>
-			<Item Name="Mouse Wheel.vi" Type="VI" URL="../SubVIs/KBM Simulation/Mouse Wheel.vi"/>
-		</Item>
 		<Item Name="Macro Utility" Type="Folder">
 			<Item Name="Check Control Class.vi" Type="VI" URL="../SubVIs/Check Control Class.vi"/>
 			<Item Name="Check for Hotkey Press.vi" Type="VI" URL="../SubVIs/Check for Hotkey Press.vi"/>
