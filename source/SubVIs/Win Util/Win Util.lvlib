@@ -18,7 +18,6 @@
 		<Item Name="Key Down.vi" Type="VI" URL="../Key Down.vi"/>
 		<Item Name="Key Press Sequence.vi" Type="VI" URL="../Key Press Sequence.vi"/>
 		<Item Name="Key Up.vi" Type="VI" URL="../Key Up.vi"/>
-		<Item Name="Main.vi" Type="VI" URL="../Main.vi"/>
 		<Item Name="Run Virtual Key Entries.vi" Type="VI" URL="../Run Virtual Key Entries.vi"/>
 		<Item Name="String to Virtual Key Array.vi" Type="VI" URL="../String to Virtual Key Array.vi"/>
 	</Item>
